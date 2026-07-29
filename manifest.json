@@ -1,6 +1,7 @@
 {
-  "version": "2026-07-16.1",
-  "updatedAt": "2026-07-16T00:00:00+08:00",
+  "catalogVersion": "2026-07-29.1",
+  "schemaVersion": 1,
+  "minAppVersion": "0.1.0",
   "downloadUrl": "https://raw.githubusercontent.com/suduwancheng/ruyuan-ledger-catalog/main/character-catalog.csv",
-  "sha256": "a49f85732310346472efb21fbeb6cd08678eb3954d07a4ce92bde3ae27655b50"
+  "sha256": "296a016b9c503e7605dac493f6de7ec32669c2a806d7140f4b253d33e1a5f494"
 }
